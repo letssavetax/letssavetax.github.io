@@ -1,0 +1,16 @@
+en:
+  - {label: "About", url: /en/about/, icon: "👋", desc: "Who is “Let’s Save Tax”, and how to reach me."}
+  - {label: "Tax Season", url: /en/tax-season/, icon: "📅", desc: "Season guides, deadlines and checklists, year by year."}
+  - {label: "Tax Topics", url: /en/topics/, icon: "🗂️", desc: "Filing, refunds, homes, business, retirement, audits, overseas and state taxes."}
+  - {label: "Seattle Life", url: /en/seattle-life/, icon: "🌲", desc: "Life in Seattle through a tax lens."}
+  - {label: "OBBBA", url: /en/obbba/, icon: "🏛️", desc: "The One Big Beautiful Bill Act: pay more or less?"}
+  - {label: "Tax Watch", url: /en/tax-watch/, icon: "🔔", desc: "Monthly digest of tax developments from authoritative sources."}
+  - {label: "Key Numbers", url: /en/numbers/, icon: "🔢", desc: "Current-year figures, each with a source and a check date."}
+zh-Hant:
+  - {label: "關於", url: /zh-hant/about/, icon: "👋", desc: "誰是節稅戰士，以及如何聯絡。"}
+  - {label: "報稅季", url: /zh-hant/tax-season/, icon: "📅", desc: "歷年報稅季指南、截止日與文件清單。"}
+  - {label: "稅務主題", url: /zh-hant/topics/, icon: "🗂️", desc: "報稅、退稅、房產、企業、退休、查稅、海外與州稅。"}
+  - {label: "西雅圖生活", url: /zh-hant/seattle-life/, icon: "🌲", desc: "用稅務眼光看西雅圖生活。"}
+  - {label: "大而美法案", url: /zh-hant/obbba/, icon: "🏛️", desc: "大而美新稅法：交更多稅還是更少？"}
+  - {label: "稅務快訊", url: /zh-hant/tax-watch/, icon: "🔔", desc: "每月整理來自權威來源的稅務新知。"}
+  - {label: "關鍵數字", url: /zh-hant/numbers/, icon: "🔢", desc: "當年度稅務數字，附來源與核對日期。"}

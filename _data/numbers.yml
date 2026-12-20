@@ -1,0 +1,83 @@
+# Keep every figure shown on the site HERE, with its source and check date.
+# status: verified | to-verify.  Dates in "YYYY-MM-DD".
+- id: std_ded_mfj_2027
+  en: "Standard deduction, married filing jointly, tax year 2027"
+  zh: "2027 年標準扣除額：已婚聯合申報"
+  value: "$33,200"
+  source_name: "IRS Rev. Proc. 2026-35 / IR-2026-133"
+  source_url: "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf"
+  last_checked: "2026-12-18"
+  next_review: "Nov 2027 (2028 figures)"
+  status: verified
+- id: std_ded_single_2027
+  en: "Standard deduction, single or married filing separately, tax year 2027"
+  zh: "2027 年標準扣除額：單身或已婚分開申報"
+  value: "$16,600"
+  source_name: "IRS Rev. Proc. 2026-35 / IR-2026-133"
+  source_url: "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf"
+  last_checked: "2026-12-18"
+  next_review: "Nov 2027 (2028 figures)"
+  status: verified
+- id: std_ded_hoh_2027
+  en: "Standard deduction, head of household, tax year 2027"
+  zh: "2027 年標準扣除額：戶長（Head of household）"
+  value: "$24,925"
+  source_name: "IRS Rev. Proc. 2026-35 / IR-2026-133"
+  source_url: "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf"
+  last_checked: "2026-12-18"
+  next_review: "Nov 2027 (2028 figures)"
+  status: verified
+- id: std_ded_2026
+  en: "Standard deduction 2026: joint $32,200 / single $16,100 / head of household $24,150"
+  zh: "2026 年標準扣除額：聯合 $32,200／單身 $16,100／戶長 $24,150"
+  value: "$32,200 / $16,100 / $24,150"
+  source_name: "IRS IR-2025-103"
+  source_url: "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill"
+  last_checked: "2026-12-18"
+  next_review: "Does not change"
+  status: verified
+- id: k401_2027
+  en: "401(k) employee contribution limit, 2027 (2026: $24,500)"
+  zh: "2027 年 401(k) 員工提撥上限（2026 年為 $24,500）"
+  value: "$25,500"
+  source_name: "IRS IR-2026-136 (Nov. 12, 2026)"
+  source_url: "https://www.irs.gov/newsroom"
+  last_checked: "2026-12-18"
+  next_review: "Nov 2027"
+  status: verified
+- id: savers_match
+  en: "Saver’s Match, from 2027: 50% of the first $2,000, up to $1,000 per person per year"
+  zh: "2027 年起 Saver’s Match：前 $2,000 的 50%，每人每年最高 $1,000"
+  value: "50% / $2,000 / $1,000"
+  source_name: "IRS IR-2026-148 (Dec. 3, 2026)"
+  source_url: "https://www.irs.gov/newsroom/irs-reminder-savers-match-begins-in-2027"
+  last_checked: "2026-12-18"
+  next_review: "Jan 2027 (Form 8880-A and income limits)"
+  status: verified
+- id: add_std_ded_2027
+  en: "Additional standard deduction, age 65+ or blind, 2027: $1,700 married / $2,100 unmarried"
+  zh: "2027 年 65 歲以上或視障額外標準扣除額：已婚 $1,700／未婚 $2,100"
+  value: "$1,700 / $2,100"
+  source_name: "Secondary sources (Tax Facts, Illinois Tax School); confirm in Rev. Proc. 2026-35"
+  source_url: "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf"
+  last_checked: "2026-12-18"
+  next_review: "Before using on a page"
+  status: to-verify
+- id: f1099_threshold_2027
+  en: "Form 1099-NEC/MISC reporting threshold for 2027 payments"
+  zh: "2027 年給付的 1099-NEC／1099-MISC 申報門檻"
+  value: "$2,100"
+  source_name: "Illinois Tax School summary; confirm in IRS guidance"
+  source_url: "https://taxschool.illinois.edu/post/new-2027-tax-rates-and-thresholds/"
+  last_checked: "2026-12-18"
+  next_review: "Before using on a page"
+  status: to-verify
+- id: estate_2027
+  en: "Estate and gift tax basic exclusion amount, 2027"
+  zh: "2027 年遺產稅與贈與稅基本免稅額"
+  value: "$15,480,000"
+  source_name: "Tax Facts / Illinois Tax School; confirm in Rev. Proc. 2026-35"
+  source_url: "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf"
+  last_checked: "2026-12-18"
+  next_review: "Before using on a page"
+  status: to-verify

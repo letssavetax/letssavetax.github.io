@@ -1,0 +1,60 @@
+en:
+  key: en
+  home: /en/
+  other_label: "繁體中文"
+  other_code: zh-Hant
+  other_home: /zh-hant/
+  skip: "Skip to content"
+  eyebrow: "Seattle · U.S. tax in plain language"
+  h1: "Keep more of what you earn."
+  lead: "Practical U.S. tax tips for individuals, families, homeowners, small businesses and overseas citizens, in English and 繁體中文."
+  btn1: "Latest Tax Watch"
+  btn1_url: /en/tax-watch/
+  btn2: "Browse topics"
+  btn2_url: /en/topics/
+  alert: "Get ready for the 2027 filing season. Start gathering your 2026 tax documents now."
+  explore: "Explore"
+  latest: "Latest articles"
+  empty: "Nothing here yet."
+  empty_other: "This section has more articles in 繁體中文."
+  read_in: "Read this article in 繁體中文"
+  published: "Published"
+  disclaimer: "For general information only, not tax advice. Consult a qualified tax professional about your situation."
+  contact: "Contact"
+  follow: "Follow"
+  source: "Source"
+  checked: "Last checked"
+  next: "Next review"
+  value: "Figure"
+  status_verified: "Verified"
+  status_check: "To verify"
+zh-Hant:
+  key: zh
+  home: /zh-hant/
+  other_label: "English"
+  other_code: en
+  other_home: /en/
+  skip: "跳到內容"
+  eyebrow: "西雅圖 · 白話美國稅務"
+  h1: "把辛苦賺的錢，留得更多。"
+  lead: "給個人、家庭、屋主、小型企業與海外公民的實用美國稅務筆記，中英雙語。"
+  btn1: "最新稅務快訊"
+  btn1_url: /zh-hant/tax-watch/
+  btn2: "瀏覽主題"
+  btn2_url: /zh-hant/topics/
+  alert: "為 2027 報稅季做好準備。現在就開始整理 2026 年的稅務文件。"
+  explore: "探索"
+  latest: "最新文章"
+  empty: "目前還沒有文章。"
+  empty_other: "這個主題在 English 版本有更多文章。"
+  read_in: "閱讀本文英文版"
+  published: "發布日期"
+  disclaimer: "內容僅供一般資訊參考，並非稅務建議。個別情況請諮詢合格的稅務專業人士。"
+  contact: "聯絡"
+  follow: "追蹤"
+  source: "來源"
+  checked: "最近核對"
+  next: "下次檢視"
+  value: "數字"
+  status_verified: "已核對"
+  status_check: "待核對"

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://letssavetax.github.io/sitemap.xml

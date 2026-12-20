@@ -1,0 +1,10 @@
+- {id: file, icon: "📝", en: "File taxes", zh: "報稅"}
+- {id: refund, icon: "💵", en: "Refund / tax due", zh: "退稅／補稅"}
+- {id: home, icon: "🏠", en: "Buy, rent, sell a home", zh: "買房／出租房／賣房"}
+- {id: business, icon: "💼", en: "Self-employed & business", zh: "個體戶／公司"}
+- {id: retirement, icon: "🌅", en: "Retirement", zh: "退休準備／退休帳戶"}
+- {id: audit, icon: "🔍", en: "Audit", zh: "查稅"}
+- {id: overseas, icon: "🌏", en: "Overseas citizens & green card holders", zh: "海外公民和綠卡持有人"}
+- {id: nonresident, icon: "🛬", en: "Non-residents & new immigrants", zh: "非居民與新移民"}
+- {id: state, icon: "🗺️", en: "State taxes", zh: "州稅"}
+- {id: reform, icon: "⚖️", en: "Tax law changes", zh: "稅法變動"}

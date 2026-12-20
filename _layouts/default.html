@@ -1,0 +1,46 @@
+{%- assign L = page.lang | default: "en" -%}
+{%- assign t = site.data.i18n[L] -%}
+{%- assign nav = site.data.nav[L] -%}
+{%- include sibling.html -%}
+{%- if sibling -%}{%- assign other = sibling.url -%}{%- else -%}{%- assign other = t.other_home -%}{%- endif -%}
+<!DOCTYPE html>
+<html lang="{{ L }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https: data:; style-src 'self' 'unsafe-inline'; font-src 'self'; frame-src https://www.youtube-nocookie.com; connect-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+{% seo %}
+{%- if sibling %}
+<link rel="alternate" hreflang="{{ L }}" href="{{ page.url | absolute_url }}">
+<link rel="alternate" hreflang="{{ sibling.lang }}" href="{{ sibling.url | absolute_url }}">
+{%- endif %}
+<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="alternate" type="application/atom+xml" href="/feed.xml" title="{{ site.title }}">
+</head>
+<body>
+<a class="skip" href="#main">{{ t.skip }}</a>
+<header class="site">
+  <div class="bar">
+    <a class="logo" href="{{ t.home }}">Let’s Save Tax <span>節稅戰士</span></a>
+    <nav aria-label="Main">
+      {%- for i in nav %}
+      <a href="{{ i.url }}"{% if page.url == i.url %} aria-current="page"{% endif %}>{{ i.label }}</a>
+      {%- endfor %}
+    </nav>
+    <a id="lang" class="lang" href="{{ other }}" hreflang="{{ t.other_code }}" lang="{{ t.other_code }}">{{ t.other_label }}</a>
+  </div>
+</header>
+<main id="main">
+{{ content }}
+</main>
+<footer class="site">
+  <p>{{ t.disclaimer }}</p>
+  <p>{{ t.contact }}: <a href="mailto:{{ site.data.site.email }}">{{ site.data.site.email }}</a> · {{ t.follow }}:
+    <a rel="noopener" href="{{ site.data.site.facebook }}">Facebook</a> ·
+    <a rel="noopener" href="{{ site.data.site.instagram }}">Instagram</a> ·
+    <a rel="noopener" href="{{ site.data.site.twitter }}">X</a></p>
+  <p>© Let’s Save Tax 節稅戰士</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,21 @@
+---
+layout: default
+---
+{%- assign L = page.lang -%}
+{%- assign t = site.data.i18n[L] -%}
+<div class="wrap narrow">
+  <h1>{{ page.title }}</h1>
+  <div class="entry">{{ content }}</div>
+  <div class="grid">
+    {%- for tp in site.data.topics %}
+    <a class="card" href="#{{ tp.id }}"><span class="ic">{{ tp.icon }}</span><h3>{{ tp[t.key] }}</h3></a>
+    {%- endfor %}
+  </div>
+  {%- for tp in site.data.topics %}
+  {%- assign items = site.posts | where: "lang", L | where_exp: "p", "p.topics contains tp.id" %}
+  <section id="{{ tp.id }}">
+    <h2>{{ tp.icon }} {{ tp[t.key] }}</h2>
+    {% include post-list.html items=items %}
+  </section>
+  {%- endfor %}
+</div>

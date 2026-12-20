@@ -1,0 +1,17 @@
+title: "Let’s Save Tax 節稅戰士"
+description: "Plain-language U.S. tax tips from Seattle, in English and 繁體中文. 西雅圖節稅戰士的雙語美國稅務筆記。"
+url: "https://letssavetax.github.io"
+baseurl: ""
+lang: en
+timezone: America/Los_Angeles
+markdown: kramdown
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+future: false
+exclude:
+  - README.md
+  - SECURITY.md
+  - review-drafts
+  - .github

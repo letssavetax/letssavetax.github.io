@@ -1,0 +1,37 @@
+name: Tax Watch candidates
+on:
+  schedule:
+    - cron: "0 16 1,15 * *"   # 1st and 15th, about 8-9 AM Pacific
+  workflow_dispatch:
+permissions:
+  issues: write
+jobs:
+  open-issue:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Open the review issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TODAY=$(date -u +%Y-%m-%d)
+          cat > body.md <<BODY
+          Time to pick this issue's Tax Watch items (aim for at least 3). Check each source below for new items since the last issue, then ask Claude to draft the English and 繁體中文 articles from the ones you choose.
+
+          ## Sources to scan
+          - [ ] IRS newsroom: https://www.irs.gov/newsroom
+          - [ ] IRS news releases for the current month: https://www.irs.gov/newsroom/news-releases-for-current-month
+          - [ ] California FTB: https://www.ftb.ca.gov/
+          - [ ] Washington Department of Revenue: https://dor.wa.gov/
+          - [ ] U.S. Tax Court opinions: https://www.ustaxcourt.gov/
+          - [ ] U.S. Courts of Appeals and Supreme Court: https://www.uscourts.gov/ and https://www.supremecourt.gov/
+          - [ ] Journal of Accountancy tax news: https://www.journalofaccountancy.com/
+
+          ## Steps
+          - [ ] Choose 3 or more items and note the official source link for each
+          - [ ] Draft English and 繁體中文 versions, with a chart or image for each
+          - [ ] Verify every figure against the source
+          - [ ] Add to _posts with a future date and time (Pacific) to schedule it
+          BODY
+          sed -i 's/^          //' body.md
+          gh issue create --title "Tax Watch candidates - $TODAY" --body-file body.md

@@ -1,0 +1,10 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- if include.items.size > 0 -%}
+<ul class="plist">
+{%- for p in include.items -%}
+  <li><a href="{{ p.url }}">{{ p.title }}</a> <time datetime="{{ p.date | date_to_xmlschema }}">{{ p.date | date: "%Y-%m-%d" }}</time></li>
+{%- endfor -%}
+</ul>
+{%- else -%}
+<p class="meta">{{ t.empty }}</p>
+{%- endif -%}

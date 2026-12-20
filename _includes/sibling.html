@@ -1,0 +1,6 @@
+{%- assign sibling = false -%}
+{%- if page.ref -%}
+  {%- assign pool = site.pages | concat: site.posts -%}
+  {%- assign cands = pool | where: "ref", page.ref -%}
+  {%- for c in cands -%}{%- unless c.lang == page.lang -%}{%- assign sibling = c -%}{%- endunless -%}{%- endfor -%}
+{%- endif -%}

@@ -1,0 +1,32 @@
+---
+layout: default
+---
+{%- assign L = page.lang -%}
+{%- assign t = site.data.i18n[L] -%}
+{%- assign nav = site.data.nav[L] -%}
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <span class="eyebrow">{{ t.eyebrow }}</span>
+      <h1>{{ t.h1 }}</h1>
+      <p class="lead">{{ t.lead }}</p>
+      <a class="btn" href="{{ t.btn1_url }}">{{ t.btn1 }}</a>
+      <a class="btn alt" href="{{ t.btn2_url }}">{{ t.btn2 }}</a>
+    </div>
+    <img src="/assets/img/hero.svg" width="400" height="260" alt="Seattle skyline with the Space Needle and Mount Rainier 西雅圖天際線">
+  </div>
+  <p class="alert">{{ t.alert }}</p>
+  <section>
+    <h2>{{ t.explore }}</h2>
+    <div class="grid">
+      {%- for i in nav %}
+      <a class="card" href="{{ i.url }}"><span class="ic">{{ i.icon }}</span><h3>{{ i.label }}</h3><p>{{ i.desc }}</p></a>
+      {%- endfor %}
+    </div>
+  </section>
+  <section>
+    <h2>{{ t.latest }}</h2>
+    {%- assign latest = site.posts | where: "lang", L | slice: 0, 8 -%}
+    {% include post-list.html items=latest %}
+  </section>
+</div>
