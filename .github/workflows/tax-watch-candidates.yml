@@ -29,7 +29,7 @@ jobs:
 
           ## Steps
           - [ ] Choose 3 or more items and note the official source link for each
-          - [ ] Draft English and 繁體中文 versions, with a chart or image for each
+          - [ ] Draft English and 中文 versions, with a chart or image for each
           - [ ] Verify every figure against the source
           - [ ] Add to _posts with a future date and time (Pacific) to schedule it
           BODY
