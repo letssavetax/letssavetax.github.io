@@ -1,13 +1,13 @@
 en:
   key: en
   home: /en/
-  other_label: "繁體中文"
+  other_label: "中文"
   other_code: zh-Hant
   other_home: /zh-hant/
   skip: "Skip to content"
   eyebrow: "Seattle · U.S. tax in plain language"
   h1: "Keep more of what you earn."
-  lead: "Practical U.S. tax tips for individuals, families, homeowners, small businesses and overseas citizens, in English and 繁體中文."
+  lead: "Practical U.S. tax tips for individuals, families, homeowners, small businesses and overseas citizens, in English and 中文."
   btn1: "Latest Tax Watch"
   btn1_url: /en/tax-watch/
   btn2: "Browse topics"
@@ -16,8 +16,8 @@ en:
   explore: "Explore"
   latest: "Latest articles"
   empty: "Nothing here yet."
-  empty_other: "This section has more articles in 繁體中文."
-  read_in: "Read this article in 繁體中文"
+  empty_other: "This section has more articles in 中文."
+  read_in: "Read this article in 中文"
   published: "Published"
   disclaimer: "For general information only, not tax advice. Consult a qualified tax professional about your situation."
   contact: "Contact"

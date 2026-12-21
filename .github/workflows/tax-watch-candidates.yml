@@ -16,7 +16,7 @@ jobs:
         run: |
           TODAY=$(date -u +%Y-%m-%d)
           cat > body.md <<BODY
-          Time to pick this issue's Tax Watch items (aim for at least 3). Check each source below for new items since the last issue, then ask Claude to draft the English and 繁體中文 articles from the ones you choose.
+          Time to pick this issue's Tax Watch items (aim for at least 3). Check each source below for new items since the last issue, then ask Claude to draft the English and 中文 articles from the ones you choose.
 
           ## Sources to scan
           - [ ] IRS newsroom: https://www.irs.gov/newsroom
