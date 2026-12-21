@@ -10,7 +10,7 @@ jobs:
   open-issue:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: pip install pyyaml==6.0.2
       - name: Build and open the review issue
         env:
